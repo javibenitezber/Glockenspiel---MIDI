@@ -13,14 +13,14 @@ int pos = 0;
 
 void setup() {
   // put your setup code here, to run once:
-  DO.write(REPOSO);  DO.attach(2);
-  RE.write(REPOSO);  RE.attach(3);
-  MI.write(REPOSO);  MI.attach(4);
-  FA.write(REPOSO);  FA.attach(5);
-  SOL.write(REPOSO); SOL.attach(6);
-  LA.write(REPOSO);  LA.attach(7);
-  SI.write(REPOSO);  SI.attach(8);
-  DO2.write(REPOSO); DO2.attach(9);
+  DO.write(REPOSO);  DO.attach(9);
+  RE.write(REPOSO);  RE.attach(8);
+  MI.write(REPOSO);  MI.attach(7);
+  FA.write(REPOSO);  FA.attach(6);
+  SOL.write(REPOSO); SOL.attach(5);
+  LA.write(REPOSO);  LA.attach(4);
+  SI.write(REPOSO);  SI.attach(3);
+  DO2.write(REPOSO); DO2.attach(2);
 }
 
 void loop() {
@@ -61,14 +61,14 @@ void loop() {
   
 //FUNCIONES ACCIONADORAS DE NOTAS
 void tocar_DO(){
-  for(pos = 3; pos <=180; pos+=1){
+  for(pos = 28; pos <=180; pos+=1){
     DO.write(pos);
     delay(5);
   }
 }
 
 void tocar_RE(){
-  for(pos = 5; pos <=180; pos+=1){
+  for(pos = 30; pos <=180; pos+=1){
     RE.write(pos);
     delay(5);
   }
@@ -82,14 +82,14 @@ void tocar_MI(){
 }
 
 void tocar_FA(){
-  for(pos = 5; pos <=180; pos+=1){
+  for(pos = 1; pos <=180; pos+=1){
     FA.write(pos);
     delay(5);
   }
 }
 
 void tocar_SOL(){
-  for(pos = 1; pos <=180; pos+=1){
+  for(pos = 7; pos <=180; pos+=1){
     SOL.write(pos);
     delay(5);
   }
